@@ -1,0 +1,19 @@
+# Variáveis de ambiente
+.env
+
+# Ambiente virtual
+venv/
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Banco de dados local
+*.db
+
+# Arquivos do VS Code
+.vscode/
+
+# Arquivos do sistema
+.DS_Store
