@@ -3,7 +3,12 @@
 
 Assistente inteligente de recrutamento com IA Generativa
 
+
+
+
 Converse em linguagem natural com uma base de candidatos. Busque, analise e compare perfis com a inteligência de um modelo de linguagem de última geração.
+
+
 
 </div>
 
@@ -13,25 +18,32 @@ O TalentFlow AI é um chatbot voltado para recrutadores que precisam navegar por
 
 A aplicação combina uma interface web construída com Flask, uma base de dados local em SQLite e o poder dos modelos da Azure OpenAI para interpretar perguntas em linguagem natural e retornar respostas contextualizadas.
 
+
 ✨ Funcionalidades
 
-💬 Chat em linguagem natural - faça perguntas livres sobre candidatos sem precisar de filtros técnicos
-🔍 Busca inteligente - o modelo interpreta a intenção da pergunta e consulta a base de dados automaticamente
-📊 Análise e comparação de perfis - peça para o assistente comparar candidatos por habilidades, experiência ou localização
-🗄️ Banco de dados local - candidatos fictícios gerados automaticamente na primeira execução para demonstração imediata
-🌐 Interface web - acessível pelo navegador, sem necessidade de instalar nada além das dependências Python
+
+💬 Chat em linguagem natural — faça perguntas livres sobre candidatos sem precisar de filtros técnicos
+🔍 Busca inteligente — o modelo interpreta a intenção da pergunta e consulta a base de dados automaticamente
+📊 Análise e comparação de perfis — peça para o assistente comparar candidatos por habilidades, experiência ou localização
+🗄️ Banco de dados local — candidatos fictícios gerados automaticamente na primeira execução para demonstração imediata
+🌐 Interface web — acessível pelo navegador, sem necessidade de instalar nada além das dependências Python
+
+
 
 🛠️ Tecnologias utilizadas
 
 CamadaTecnologiaLinguagemPython 3.10+Framework WebFlaskIA GenerativaAzure OpenAI (GPT-4)Banco de DadosSQLiteGerenciamento de variáveispython-dotenvDependênciasopenai, pandas, colorama
 
+
 🚀 Como executar localmente
 
 Pré-requisitos
 
+
 Python 3.10 ou superior
 Conta com acesso à Azure OpenAI e uma implantação (deployment) configurada
 Git
+
 
 1. Clone o repositório
 
@@ -57,7 +69,11 @@ bashpython server.py
 
 Acesse no navegador: http://localhost:5000
 
+
 Na primeira execução, o banco de dados é criado automaticamente e populado com dados fictícios de candidatos para demonstração.
+
+
+
 
 📁 Estrutura do projeto
 
@@ -72,6 +88,7 @@ talentflow_ia/
 ├── requirements.txt     # Dependências do projeto
 └── .env                 # Variáveis de ambiente (não versionado)
 
+
 💡 Como funciona
 
 Usuário digita uma pergunta
@@ -85,6 +102,10 @@ O modelo interpreta a intenção e consulta o banco de dados
 A resposta é formatada e retornada ao usuário em linguagem natural
 
 O chatbot mantém o contexto da conversa, permitindo perguntas de acompanhamento como "e desses, quais têm inglês avançado?" sem precisar repetir o contexto anterior.
+
+
+
+
 
 <div align="center">
 Desenvolvido por Willian · Feito com 🤖 e ☕
